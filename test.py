@@ -2,6 +2,7 @@ import unittest
 import random
 from sorting import merge_sort, quick_sort
 
+
 class TestSortingAlgorithms(unittest.TestCase):
 
     def test_empty_list(self):

@@ -14,6 +14,7 @@ def run_benchmark():
 
     print(f"Запуск бенчмарку для {len(data)} елементів...\n")
 
+
     start_time = time.time()
     merge_res = merge_sort(data_for_merge)
     merge_time = time.time() - start_time
