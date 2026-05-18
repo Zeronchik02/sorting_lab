@@ -13,6 +13,7 @@ class TestSortingAlgorithms(unittest.TestCase):
         self.assertEqual(merge_sort(arr), [1, 2, 3, 4, 5])
         self.assertEqual(quick_sort(arr), [1, 2, 3, 4, 5])
 
+
     def test_reverse_sorted(self):
         arr = [5, 4, 3, 2, 1]
         self.assertEqual(merge_sort(arr), [1, 2, 3, 4, 5])
