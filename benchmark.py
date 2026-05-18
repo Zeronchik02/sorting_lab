@@ -7,13 +7,26 @@ sys.setrecursionlimit(20000)
 
 
 def run_benchmark():
-    data = [random.randint(-100000, 100000) for _ in range(10000)]
+    print("--- Результати для скріншоту (20 випадкових значень) ---")
+    demo_data = [random.randint(-100, 100) for _ in range(20)]
 
+    print("Згенеровані значення:")
+    print(" ".join(map(str, demo_data)))
+
+    merge_demo = merge_sort(demo_data.copy())
+    print("Значення після роботи Merge Sort:")
+    print(" ".join(map(str, merge_demo)))
+
+    quick_demo = quick_sort(demo_data.copy())
+    print("Значення після роботи Quick Sort:")
+    print(" ".join(map(str, quick_demo)))
+
+    print("\n" + "=" * 50 + "\n")
+
+    print("--- Порівняння часу виконання (10 000 елементів) ---")
+    data = [random.randint(-100000, 100000) for _ in range(10000)]
     data_for_merge = data.copy()
     data_for_quick = data.copy()
-
-    print(f"Запуск бенчмарку для {len(data)} елементів...\n")
-
 
     start_time = time.time()
     merge_res = merge_sort(data_for_merge)
